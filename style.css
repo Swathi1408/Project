@@ -1,0 +1,305 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Dancing Script', cursive;
+}
+
+.Head_container{
+    /*background-color: rgb(12, 12, 17);*/
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 25px 50px;
+}
+
+.logo{
+    font-family: 'Dancing Script', cursive;
+    font-size: 18px;
+    color: white;
+    padding: 0px 110px;
+    justify-content: start;
+    
+}
+
+.firstsec{
+    background-image: url(https://themewagon.github.io/feane/images/hero-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 750px;
+
+}
+
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    cursor: pointer;
+    color: orange;
+    transition: all 0.8s ease-in-out;
+}
+
+.sec{
+    gap: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.menu ul{
+    display: flex;
+    /* align-items: center; */
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0px 60px;
+    font-size: 15px;
+    gap: 35px;  
+    list-style-type: none; /*to remove a dot in list*/
+}
+
+.icons ul{
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    gap: 15px;
+    list-style-type: none;
+
+}
+
+.icons img{
+    background-color: white;
+    border-radius: 15px;
+}
+
+.btn button{ 
+    /* display: flex; */
+    background-color: #ffbe33;
+    width: 100px;
+    height: 33px;
+    border-radius: 15px;
+    border: none;
+    color: white;
+    
+}
+
+.sub_menu{
+    position: relative;
+    
+}
+
+.sub_menu1{
+    display: none; 
+    position: absolute;
+    top: 30px;
+    left: -66px;
+}
+
+.sub_menu1 ul{
+    display: block;
+    position: absolute;
+    
+    
+}
+
+.sub_menu1 ul li{
+    background-color: rgb(212, 185, 185); 
+    margin: 15px;
+    padding: 5px 5px;
+    width: 100%;
+}
+
+.sub_menu:hover .sub_menu1{
+    display: block;
+    transition: all 0.8s ease-in-out;
+}
+
+.hero{
+    color: white;
+}
+     
+.herohead{
+    font-size: 35px;
+    font-weight: bold;
+    font-family: 'Dancing Script', cursive; 
+    /* margin: 200px;   */
+    padding: 165px 0px 20px 257px; 
+}
+
+.herocontent{
+    font-size: 18px;
+    width: 850px;
+    padding-left: 254px;
+    padding-bottom: 25px;
+}
+
+.herobtn a{
+    padding-left: 254px;
+}
+
+.herobtn a button{
+    background-color: #ffbe33;
+    color: white;
+    width: 150px;
+    height: 50px;
+    border-radius: 45px;
+    border: none;
+    transition: all 0.8s ease-in-out;
+}
+
+.herobtn a button:hover{
+    background-color: #a27618;
+}
+
+
+
+.rec1{
+    background-color: #222831;
+    width: 500px;
+    height: 200px;
+    margin: 20px;  
+    display: flex; 
+    margin: 90px 0px 0px 250px;
+}
+
+.img1 img{
+    border: 5px solid #ffbe33;
+    width: 175px;
+    height: 175px;
+    margin: 20px;
+    border-radius: 100%;
+    color: white;
+    
+}
+
+.cont1{
+    padding: 40px 15px;
+    color: white;
+}
+
+h5{
+    font-size: 20px;
+    font-weight: 100px;
+    padding-bottom: 10px;
+    /* padding-top: 10px; */
+    /* font-family: 'Dancing Script', cursive; */
+}
+
+h6 span{
+    font-size: 20px;
+    font-weight: 100px;
+}
+
+
+.cont1 button{
+    background-color: #ffbe33;
+    color: white;
+    width: 150px;
+    height: 40px;
+    border-radius: 45px;
+    border: none;
+    transition: all 0.8s ease-in-out;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.cont1 img{
+    width: 20px;
+    background: transparent;
+}
+
+
+.sec1{
+    display: flex;
+}
+
+.rec2{
+    background-color: #222831;
+    width: 500px;
+    height: 200px;
+    margin: 20px;  
+    display: flex; 
+    margin: 90px 230px 0px 20px;
+}
+
+.img2 img{
+    border: 5px solid #ffbe33;
+    width: 175px;
+    height: 175px;
+    margin: 20px;
+    border-radius: 100%;
+    color: white;
+}
+
+.cont2{
+    padding: 40px 15px;
+    color: white;
+}
+
+.cont2 button{
+    background-color: #ffbe33;
+    color: white;
+    width: 150px;
+    height: 40px;
+    border-radius: 45px;
+    border: none;
+    transition: all 0.8s ease-in-out;
+    
+}
+
+.cont2 img{
+    width: 20px;
+    background: transparent;
+}
+
+.head1 h1{
+    margin: 90px 0px 0px 250px;
+    font-size: 50px;
+}
+
+.formcont input{
+     margin: 25px 0px 0px 250px;
+     width: 500px;
+     height: 50px;
+     border-radius: 15px;
+     font-size: medium;
+     padding: 0px 0px 0px 30px;
+     /* height: 35px; */
+} 
+
+.bookbtn button{
+     margin: 25px 0px 0px 250px;
+     background-color: #ffbe33;
+     color: white;
+     width: 150px;
+     height: 40px;
+     border-radius: 45px;
+
+}
+
+.sec3{
+    display: flex;
+}
+
+.map iframe{
+     margin: 175px 230px 0px 40px;
+}
+
+
+
+
+
+@media (min-width:320px) and (max-width: 480px){
+    .Head_container{
+        width: inherit;
+    }
+
+    
+
+    
+
+}
